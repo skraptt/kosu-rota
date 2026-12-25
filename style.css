@@ -49,3 +49,9 @@ input[type=search] { flex: 1; }
   #panel { overflow: visible; }
 }
 .leaflet-control-attribution { font-size: .6875rem; }
+.arrow svg { display: block; width: 26px; height: 26px; overflow: visible; }
+.tag { padding: 2px 7px; border: 0; border-radius: 6px; background: #1c2420; color: #fff; font-size: .75rem; font-weight: 600; box-shadow: none; }
+.tag::before { border-top-color: #1c2420 !important; }
+.leaflet-popup-content .main { margin: 0; }
+#legend i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; vertical-align: -1px; background: #c8410b; }
+#legend .back { background: #1f3a5f; margin-left: 12px; box-shadow: 0 0 0 1px #fff6; }
