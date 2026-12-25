@@ -48,3 +48,4 @@ input[type=search] { flex: 1; }
   body { display: flex; flex-direction: column-reverse; justify-content: flex-end; }
   #panel { overflow: visible; }
 }
+.leaflet-control-attribution { font-size: .6875rem; }

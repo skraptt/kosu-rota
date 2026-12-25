@@ -1,11 +1,9 @@
 (function () {
   'use strict';
   const $ = id => document.getElementById(id);
-  const map = L.map('map').setView([39, 35], 6);
-  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-    maxZoom: 19,
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
-  }).addTo(map);
+  const map = L.map('map', { maxZoom: 19 }).setView([39, 35], 6);
+  // OpenFreeMap anahtar ve Referer istemez; dosyadan açılan sayfada da çalışır
+  L.maplibreGL({ style: 'https://tiles.openfreemap.org/styles/liberty' }).addTo(map);
 
   const accent = () => getComputedStyle(document.documentElement).getPropertyValue('--accent').trim();
   const nf = (v, d) => v.toLocaleString('tr-TR', { minimumFractionDigits: d, maximumFractionDigits: d });

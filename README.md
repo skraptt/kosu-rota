@@ -5,7 +5,7 @@ Kurulum, hesap ve API anahtarı yok. Düz HTML ve JavaScript.
 
 ## Kullanım
 
-- **Bilgisayarda:** `index.html` dosyasını Chrome ile aç. Harita sunucusu dosyadan açılan sayfaları engelleyebilir; kalıcı kullanım için aşağıdaki adres daha sağlam.
+- **Bilgisayarda:** `index.html` dosyasını Chrome ile aç.
 - **Telefonda:** https://skraptt.github.io/kosu-rota/ adresini aç (GitHub Pages açıkken). Konum izni için sayfanın HTTPS üzerinden açılması gerekir.
 
 ## COROS saatine aktarma
@@ -26,7 +26,7 @@ Yükseklik verisi uydu kaynaklıdır; tırmanış saatindekinden farklı çıkab
 
 | İş | Servis |
 | --- | --- |
-| Harita | OpenStreetMap |
+| Harita | OpenFreeMap |
 | Rota | FOSSGIS Valhalla, yedek olarak BRouter |
 | Adres arama | Nominatim |
 | Yükseklik | AWS Terrain Tiles |
@@ -42,4 +42,4 @@ Trafik, aydınlatma ve kapalı yollar kontrol edilmez. Koşmadan önce rotaya ha
 
 ## Lisans
 
-Kod MIT. Leaflet BSD-2-Clause (`vendor/leaflet/LICENSE`). Harita verisi © OpenStreetMap katkıcıları, ODbL.
+Kod MIT. Leaflet BSD-2-Clause, MapLibre GL JS BSD-3-Clause, Leaflet eklentisi ISC (lisanslar `vendor/` içinde). Harita verisi © OpenStreetMap katkıcıları, ODbL.
