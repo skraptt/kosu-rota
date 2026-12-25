@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Koşu Rota</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="panel">
+  <h1>Koşu Rota</h1>
+  <form id="form">
+    <fieldset>
+      <legend>Başlangıç</legend>
+      <button type="button" id="locate" class="soft">Konumumu bul</button>
+      <div class="row">
+        <input id="address" type="search" placeholder="veya adres yaz" aria-label="Adres" enterkeyhint="search">
+        <button type="button" id="find" class="soft">Ara</button>
+      </div>
+      <p id="where" class="hint">Haritaya dokunarak da seçebilirsin.</p>
+    </fieldset>
+    <fieldset>
+      <legend>Mesafe</legend>
+      <label class="km"><input id="km" type="number" inputmode="decimal" min="1" max="50" step="0.1" value="10" required aria-label="Mesafe, kilometre"> km</label>
+      <div class="chips" id="quick">
+        <button type="button">5</button><button type="button">10</button><button type="button">15</button><button type="button">21.1</button>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>Zemin</legend>
+      <div class="seg">
+        <label><input type="radio" name="terrain" value="flat" checked><span>Düz</span></label>
+        <label><input type="radio" name="terrain" value="rolling"><span>Dalgalı</span></label>
+        <label><input type="radio" name="terrain" value="hills"><span>Tepe</span></label>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>Şekil</legend>
+      <div class="seg">
+        <label><input type="radio" name="shape" value="loop" checked><span>Tur</span></label>
+        <label><input type="radio" name="shape" value="outback"><span>Git-gel</span></label>
+      </div>
+    </fieldset>
+    <button id="go" class="main">Rota oluştur</button>
+  </form>
+  <p id="status" role="status"></p>
+  <section id="results" hidden>
+    <div id="list"></div>
+    <div id="chart"></div>
+    <button type="button" id="share" class="main" hidden>COROS'a gönder</button>
+    <button type="button" id="download" class="main">GPX indir</button>
+    <button type="button" id="again" class="soft">Başka rotalar dene</button>
+    <p class="hint">Telefonda GPX dosyasını COROS uygulamasıyla aç, kaydet, sonra saatine eşitle.</p>
+  </section>
+</main>
+<div id="map"></div>
+<script src="vendor/leaflet/leaflet.js"></script>
+<script src="core.js"></script>
+<script src="services.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
