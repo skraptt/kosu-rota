@@ -5,7 +5,7 @@ Kurulum, hesap ve API anahtarı yok. Düz HTML ve JavaScript.
 
 ## Kullanım
 
-- **Bilgisayarda:** `index.html` dosyasını Chrome ile aç.
+- **Bilgisayarda:** `index.html` dosyasını Chrome ile aç. Harita sunucusu dosyadan açılan sayfaları engelleyebilir; kalıcı kullanım için aşağıdaki adres daha sağlam.
 - **Telefonda:** https://skraptt.github.io/kosu-rota/ adresini aç (GitHub Pages açıkken). Konum izni için sayfanın HTTPS üzerinden açılması gerekir.
 
 ## COROS saatine aktarma
@@ -26,7 +26,7 @@ Yükseklik verisi uydu kaynaklıdır; tırmanış saatindekinden farklı çıkab
 
 | İş | Servis |
 | --- | --- |
-| Harita | OpenStreetMap (dosyadan açınca CARTO) |
+| Harita | OpenStreetMap |
 | Rota | FOSSGIS Valhalla, yedek olarak BRouter |
 | Adres arama | Nominatim |
 | Yükseklik | AWS Terrain Tiles |

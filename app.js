@@ -2,12 +2,9 @@
   'use strict';
   const $ = id => document.getElementById(id);
   const map = L.map('map').setView([39, 35], 6);
-  // OSM karo sunucusu Referer ister; dosyadan açılan sayfa bunu gönderemez
-  const local = location.protocol === 'file:';
-  L.tileLayer(local ? 'https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png'
-    : 'https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
     maxZoom: 19,
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' + (local ? ' &copy; CARTO' : '')
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
   }).addTo(map);
 
   const accent = () => getComputedStyle(document.documentElement).getPropertyValue('--accent').trim();
